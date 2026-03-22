@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <title>Sign Up</title>
+</head>
+<body>
+    <main>
+        <div class="form-container">
+            <h1>Sign Up</h1>
+            <form id="signupForm" action="welcome.html">
+                <section>
+                    <label>First Name</label>
+                    <input type="text" name="firstName" required>
+                    
+                    <label>Last Name</label>
+                    <input type="text" name="lastName" required>
+                    
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <input type="radio" name="gender" value="m" id="male"><label for="male" class="radio-label">Male</label>
+                        <input type="radio" name="gender" value="f" id="female"><label for="female" class="radio-label">Female</label>
+                    </div>
+
+                    <label>Zip Code</label>
+                    <input id="zip" name="zip" type="text" placeholder="e.g. 93955">
+                    <span id="cityError" class="error-text"></span>
+                    
+                    <div class="location-data">
+                        City: <span id="city"></span><br>
+                        Lat: <span id="lat"></span> | Long: <span id="long"></span>
+                    </div>
+
+                    <label>State</label>
+                    <select id="state" name="state"></select>
+
+                    <label>County</label>
+                    <select id="county" name="county"></select>
+
+                    <label>Username</label>
+                    <input id="username" name="username" type="text">
+                    <div id="usernameError"></div>
+
+                    <label>Password</label>
+                    <input id="pwd" name="password" type="password">
+                    <div id="sPwd" class="password-hint"></div>
+
+                    <label>Retype Password</label>
+                    <input id="pwdConfirm" type="password">
+
+                    <button type="submit" id="submitBtn">Sign Up</button>
+                    
+                    <div id="formErrors" class="error-box"></div>
+                </section>
+            </form>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

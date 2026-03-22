@@ -1,0 +1,99 @@
+/* General Layout */
+body {
+    background-color: #f0f4f8;
+    color: #334e68;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form-container, .welcome-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 500px;
+    border-top: 8px solid #007bff;
+}
+
+h1 {
+    color: #102a43;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+/* Inputs & Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input[type="text"], input[type="password"], select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9e2ec;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Helper Elements */
+.location-data {
+    background: #f0f4f8;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 13px;
+    border-radius: 4px;
+    color: #627d98;
+}
+
+.password-hint {
+    font-size: 12px;
+    color: #486581;
+    margin-top: 4px;
+}
+
+.error-text { color: #d32f2f; font-size: 12px; }
+
+.error-box {
+    background: #fff1f0;
+    color: #d32f2f;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+    display: none;
+    border: 1px solid #ffa39e;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.2s;
+}
+
+button:hover { background-color: #0056b3; }
+
+/* Welcome Page Specific */
+.welcome-body { align-items: center; height: 80vh; }
+.welcome-card { text-align: center; }
+.back-link { display: inline-block; margin-top: 20px; color: #007bff; text-decoration: none; }
